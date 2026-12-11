@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Диас — студент, изучающий Python | Портфолио</title>
+    <meta name="description" content="Портфолио студента IT-специальности, изучающего Python: навыки, проекты и контакты." />
+    <meta property="og:title" content="Диас — портфолио" />
+    <meta property="og:description" content="Студент IT-специальности, изучающий Python." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></symbol>
+      <symbol id="icon-terminal" viewBox="0 0 24 24"><path d="m4 17 6-6-6-6M12 19h8" /></symbol>
+      <symbol id="icon-file-code" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z M14 2v6h6M10 13l-2 2 2 2M14 13l2 2-2 2" /></symbol>
+      <symbol id="icon-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3" /><path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6" /></symbol>
+      <symbol id="icon-cloud-sun" viewBox="0 0 24 24"><path d="M12 2v2M4.93 4.93l1.41 1.41M2 12h2M20 12h2M17.66 6.34l1.41-1.41M15.9 15.9A5 5 0 0 0 12 8a5 5 0 0 0-3.54 1.46M13 22H5a4 4 0 1 1 .61-7.96A6 6 0 0 1 17 15a3.5 3.5 0 0 1-4 6.96" /></symbol>
+      <symbol id="icon-table" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 9h18M3 15h18M9 3v18M15 3v18" /></symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6" /></symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></symbol>
+    </svg>
+
+    <div class="page-shell">
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <header class="site-header">
+        <div class="header-inner">
+          <a href="#top" class="logo">&lt;Диас /&gt;</a>
+          <nav class="desktop-nav" aria-label="Основная навигация">
+            <a href="#about" class="nav-link">Обо мне</a>
+            <a href="#skills" class="nav-link">Навыки</a>
+            <a href="#projects" class="nav-link">Проекты</a>
+            <a href="#contacts" class="nav-link">Контакты</a>
+          </nav>
+          <a href="#contacts" class="btn btn-primary mobile-contact">Связаться</a>
+        </div>
+        <nav class="mobile-nav" aria-label="Мобильная навигация">
+          <a href="#about" class="nav-link">Обо мне</a>
+          <a href="#skills" class="nav-link">Навыки</a>
+          <a href="#projects" class="nav-link">Проекты</a>
+          <a href="#contacts" class="nav-link">Контакты</a>
+        </nav>
+      </header>
+
+      <main id="top" class="main-content">
+        <section class="hero" aria-labelledby="hero-title">
+          <span class="tag hero-tag"><span class="status-dot"></span>Изучаю Python</span>
+          <h1 id="hero-title">Привет, я <span class="text-gradient">Диас</span></h1>
+          <p class="hero-text">Студент IT-специальности. Изучаю Python и делаю свои первые проекты.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary btn-large group">Смотреть проекты <svg class="icon arrow-icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+            <a href="#contacts" class="btn btn-outline btn-large">Связаться со мной</a>
+          </div>
+        </section>
+
+        <section id="about" class="section" aria-labelledby="about-title">
+          <div class="section-heading">
+            <span class="section-number">01</span>
+            <h2 id="about-title">Обо мне</h2>
+            <span class="heading-line"></span>
+          </div>
+          <div class="card about-card">
+            <p>Меня зовут Диас, я студент IT-специальности. Сейчас изучаю Python и закрепляю знания на практике: пишу Telegram-бота и работаю с базой данных PostgreSQL.</p>
+          </div>
+        </section>
+
+        <section id="skills" class="section" aria-labelledby="skills-title">
+          <div class="section-heading">
+            <span class="section-number">02</span>
+            <h2 id="skills-title">Мои навыки</h2>
+            <span class="heading-line"></span>
+          </div>
+          <div class="skills-grid">
+            <article class="card card-hover skill-card">
+              <div class="skill-top"><div class="icon-box"><svg class="icon" aria-hidden="true"><use href="#icon-terminal"></use></svg></div><span class="tag">Базовый</span></div>
+              <h3>Python</h3>
+              <p>Основной язык, который я изучаю</p>
+              <div class="level" role="img" aria-label="Уровень: Базовый, 2 из 3"><span class="filled"></span><span class="filled"></span><span></span></div>
+            </article>
+            <article class="card card-hover skill-card">
+              <div class="skill-top"><div class="icon-box"><svg class="icon" aria-hidden="true"><use href="#icon-file-code"></use></svg></div><span class="tag">Базовый</span></div>
+              <h3>SQL</h3>
+              <p>Запросы к базам данных</p>
+              <div class="level" role="img" aria-label="Уровень: Базовый, 2 из 3"><span class="filled"></span><span class="filled"></span><span></span></div>
+            </article>
+            <article class="card card-hover skill-card">
+              <div class="skill-top"><div class="icon-box"><svg class="icon" aria-hidden="true"><use href="#icon-database"></use></svg></div><span class="tag">Базовый</span></div>
+              <h3>PostgreSQL</h3>
+              <p>Работа с реляционной базой данных</p>
+              <div class="level" role="img" aria-label="Уровень: Базовый, 2 из 3"><span class="filled"></span><span class="filled"></span><span></span></div>
+            </article>
+          </div>
+          <p class="scale-note">Шкала: начальный · базовый · средний</p>
+        </section>
+
+        <section id="projects" class="section" aria-labelledby="projects-title">
+          <div class="section-heading">
+            <span class="section-number">03</span>
+            <h2 id="projects-title">Проекты</h2>
+            <span class="heading-line"></span>
+          </div>
+          <div class="projects-grid">
+            <article class="card card-hover project-card group">
+              <span class="project-number" aria-hidden="true">01</span>
+              <div class="icon-box project-icon"><svg class="icon" aria-hidden="true"><use href="#icon-cloud-sun"></use></svg></div>
+              <h3>Telegram-бот погоды</h3>
+              <p class="project-description">Бот, который показывает погоду по запросу пользователя прямо в Telegram.</p>
+              <ul class="project-points">
+                <li><svg class="icon check-icon" aria-hidden="true"><use href="#icon-check"></use></svg>Написан на Python</li>
+                <li><svg class="icon check-icon" aria-hidden="true"><use href="#icon-check"></use></svg>Работает в Telegram</li>
+                <li><svg class="icon check-icon" aria-hidden="true"><use href="#icon-check"></use></svg>Отвечает на запрос данными о погоде</li>
+              </ul>
+              <div class="project-tags"><span class="tag">Python</span><span class="tag">Telegram</span></div>
+            </article>
+            <article class="card card-hover project-card group">
+              <span class="project-number" aria-hidden="true">02</span>
+              <div class="icon-box project-icon"><svg class="icon" aria-hidden="true"><use href="#icon-table"></use></svg></div>
+              <h3>Работа с базой данных PostgreSQL</h3>
+              <p class="project-description">Проект по работе с базой данных PostgreSQL: хранение данных и запросы к ним.</p>
+              <ul class="project-points">
+                <li><svg class="icon check-icon" aria-hidden="true"><use href="#icon-check"></use></svg>База данных PostgreSQL</li>
+                <li><svg class="icon check-icon" aria-hidden="true"><use href="#icon-check"></use></svg>Хранение данных в таблицах</li>
+                <li><svg class="icon check-icon" aria-hidden="true"><use href="#icon-check"></use></svg>Запросы на SQL</li>
+              </ul>
+              <div class="project-tags"><span class="tag">PostgreSQL</span><span class="tag">SQL</span></div>
+            </article>
+          </div>
+        </section>
+
+        <section id="contacts" class="section" aria-labelledby="contacts-title">
+          <div class="section-heading">
+            <span class="section-number">04</span>
+            <h2 id="contacts-title">Контакты</h2>
+            <span class="heading-line"></span>
+          </div>
+          <div class="card contact-card">
+            <div class="contact-glow" aria-hidden="true"></div>
+            <div class="contact-content">
+              <div class="icon-box project-icon contact-icon"><svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg></div>
+              <h3>Давайте познакомимся</h3>
+              <p>Контакты скоро появятся здесь.</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">© <span id="current-year">2026</span> Диас</footer>
+    </div>
+  </body>
+</html>
