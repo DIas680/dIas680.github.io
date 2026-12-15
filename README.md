@@ -12,3 +12,6 @@
 
 ## Ссылка на сайт
 https://dias680.github.io/
+
+## Контакты
+GitHub: https://github.com/Dias680
