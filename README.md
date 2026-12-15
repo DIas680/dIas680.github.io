@@ -16,4 +16,5 @@ https://dias680.github.io/
 ## Контакты
 GitHub: https://github.com/Dias680
 
-.
+## Развитие проекта
+Сайт будет постепенно улучшаться.
